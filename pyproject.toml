@@ -1,0 +1,9 @@
+[project]
+name = "enc-geojson-ingestion-layer"
+version = "0.1.0"
+description = "ENC GeoJSON ingestion layer"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
